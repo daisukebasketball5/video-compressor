@@ -12,3 +12,10 @@ document.getElementById('convert').addEventListener('click', () => show('convert
 for (const btn of document.querySelectorAll('.back')) {
   btn.addEventListener('click', () => show('dashboard'));
 }
+
+document.getElementById('select-compress').addEventListener('click', async () => {
+  const filePath = await window.api.selectVideo();
+  if (filePath) {
+    document.getElementById('compress-file').textContent = filePath;
+  }
+});
