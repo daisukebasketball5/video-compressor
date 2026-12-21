@@ -5,8 +5,25 @@
     <title>Video Compressor</title>
   </head>
   <body>
-    <h1>Video Compressor</h1>
-    <button id="compress">圧縮する</button>
-    <button id="convert">変換する</button>
+    <!-- ダッシュボード -->
+    <div id="dashboard">
+      <h1>Video Compressor</h1>
+      <button id="compress">圧縮する</button>
+      <button id="convert">変換する</button>
+    </div>
+  
+    <!-- 圧縮の画面 -->
+    <div id="compress-screen" hidden>
+      <h2>動画を圧縮</h2>
+      <button class="back">戻る</button>
+    </div>
+  
+    <!-- 変換の画面 -->
+    <div id="convert-screen" hidden>
+      <h2>動画を変換</h2>
+      <button class="back">戻る</button>
+    </div>
+  
+    <script src="renderer.js"></script>
   </body>
 </html>
